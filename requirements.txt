@@ -1,0 +1,8 @@
+# CNC & Laser Feed/Speed Advisor — Python dependencies
+#
+# All dependencies are part of the Python standard library:
+#   tkinter  — GUI  (Linux: sudo apt-get install python3-tk)
+#   sqlite3  — database
+#
+# No additional pip packages are required.
+# Python 3.10 or newer recommended.
