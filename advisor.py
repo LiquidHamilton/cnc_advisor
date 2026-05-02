@@ -1,18 +1,8 @@
-"""
-Tuned for: Sienci AltMill with 2.2kW 220V spindle
-Spindle range: 10,000 RPM minimum (air-cooled thermal floor) — 24,000 RPM maximum
-"""
-
 from __future__ import annotations
 from typing import Optional
 
 from models import Material, Tool, Operation, CuttingProfile
 
-# ---------------------------------------------------------------------------
-# AltMill spindle constraints
-# ---------------------------------------------------------------------------
-# Air-cooled spindles must not run below 10,000 RPM or bearings overheat.
-# 24,000 RPM is the rated maximum.
 SPINDLE_RPM_MIN = 10_000
 SPINDLE_RPM_MAX = 24_000
 

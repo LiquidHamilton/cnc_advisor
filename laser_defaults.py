@@ -1,27 +1,3 @@
-"""
-laser_defaults.py - Empirically-validated laser settings for all J-Tech laser heads.
-
-All speeds are in inches per minute (IPM).  Power is 0-100 %.
-Air-assist is recommended for ALL cutting operations and most heavy-fill engraving.
-
-Scaling philosophy
-------------------
-The 14W Dual PRO SI is used as the primary reference laser because:
-  - It is the most common attachment laser sold by J-Tech
-
-Other models use speed-scaling factors derived from their optical power ratio,
-cross-validated against J-Tech's published speed comparison charts.
-
-Speed scale relative to 14W baseline:
-  7W+  → 0.45x  (needs ~2.2x more time or passes)
-  14W  → 1.00x  (reference)
-  24W  → 1.60x
-  44W  → 2.75x
-  64W  → 3.40x
-
-Settings flagged NOT_CAPABLE mean the laser is underpowered for that operation.
-"""
-
 from models import LaserMaterial
 
 # ---------------------------------------------------------------------------

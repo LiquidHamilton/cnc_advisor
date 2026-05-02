@@ -1,17 +1,3 @@
-"""
-Tuned for: Sienci AltMill with 2.2kW 220V spindle (10,000 RPM min, 24,000 RPM max)
-
-Verification (1/4" tool at 65th percentile):
-  MDF / softwood:   ~20,000 RPM  (Sienci recommends 20,000)
-  Hardwood:         ~17,500 RPM  (Sienci recommends 18,000)
-  Aluminum 6061:    ~16,700 RPM  (Sienci recommends 15,000-18,000)
-
-Aluminum chip load note
------------------------
-chipload_factor for aluminum is tuned for SINGLE-FLUTE tooling (correct choice
-at router spindle speeds). If using a 2-flute, halve the chip load factor.
-"""
-
 from models import Material, Tool, Operation
 
 # ---------------------------------------------------------------------------
